@@ -307,13 +307,13 @@
               p.mb-0.text-center #[b Ejemplo:] porcentaje de rondas realizadas.
         .col-xl-4.col-md-9.mb-4.mb-lg-0(data-aos="zoom-in")
           .box___style_8.h-100
-            h4.mb-0.text-center KCI — #[b Key Control Indicator]
+            h4.mb-0.text-center KCI — #[b #[i Key Control Indicator]]
             .fit___p_card
               p.mb-0.text-center Evalúa la eficacia de un control específico. 
               p.mb-0.text-center #[b Ejemplo:] porcentaje de cámaras operativas.
         .col-xl-4.col-md-9(data-aos="zoom-in")
           .box___style_8.h-100
-            h4.mb-0.text-center KRI — #[b Key Risk Indicator]
+            h4.mb-0.text-center KRI — #[b #[i Key Risk Indicator]]
             .fit___p_card
               p.mb-0.text-center Mide el nivel de exposición o la evolución de un riesgo. 
               p.mb-0.text-center #[b Ejemplo:] número de incidentes críticos registrados durante el mes.

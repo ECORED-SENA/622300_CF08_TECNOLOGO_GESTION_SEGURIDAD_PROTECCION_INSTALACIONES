@@ -490,7 +490,7 @@
               .row.justify-content-center.align-items-center
                 .col-xl-6.mb-4
                   h4 Selección de métricas o variables de medición
-                  p.mb-0 Se determinan las variables que permitirán medir el cumplimiento de cada objetivo. Por ejemplo, para reducir los accesos no autorizados puede utilizarse como indicador el número de eventos registrados por mes. También es posible diferenciar entre métricas relacionadas con la implementación de controles y métricas orientadas a medir su efectividad.
+                  p.mb-0 Se determinan las variables que permitirán medir el cumplimiento de cada objetivo. Por ejemplo, para reducir los accesos no autorizados puede utilizarse como indicador, el número de eventos registrados por mes. También es posible diferenciar entre métricas relacionadas con la implementación de controles y métricas orientadas a medir su efectividad.
                 .col-xl-6
                   figure
                     img(src='@/assets/curso/temas/t1/img43.png', alt='' style="max-width: 500px").m-auto
@@ -534,7 +534,7 @@
 </template>
 
 <script>
-import audio1 from '@/assets/curso/temas/t1/audios/audio-ej.mp3'
+import audio1 from '@/assets/curso/temas/t1/audios/Podcast_Indicadores_Gestion_Seguridad_Privada.mp3'
 export default {
   name: 'Tema1',
   data: () => ({
