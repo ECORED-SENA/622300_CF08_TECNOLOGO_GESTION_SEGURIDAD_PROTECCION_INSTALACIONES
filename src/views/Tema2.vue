@@ -172,7 +172,7 @@
             p.mb-0 En el siguiente apartado se describen las principales características que debe reunir un indicador para convertirse en una herramienta efectiva de seguimiento y gestión dentro del plan de seguridad.
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/2L91WMqw96A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/V6ZyNpNFk9M" title="Tipos y características de los indicadores" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
         figcaption.fit___figcaption-video Video. Tipos y características de los indicadores
       p.mb-5 Para que un indicador del plan de seguridad contribuya efectivamente al seguimiento, la evaluación y la toma de decisiones, debe cumplir una serie de características que garanticen su calidad, utilidad y aplicación práctica. Estas características permiten obtener información confiable y orientar acciones de mejora dentro de la gestión de la seguridad. A continuación, se describen las principales características de los indicadores del plan de seguridad:
       .row.align-items-center.mb-3

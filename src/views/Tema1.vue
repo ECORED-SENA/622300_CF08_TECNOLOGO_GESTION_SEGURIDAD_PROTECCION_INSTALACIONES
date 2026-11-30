@@ -311,7 +311,7 @@
           p.mb-5 A continuación, se presenta un recurso audiovisual que explica el proceso de construcción de indicadores de desempeño y su aplicación en la evaluación de procesos y resultados: 
           figure(data-aos="zoom-in").mb-5
             .video
-              iframe(width="560" height="315" src="https://www.youtube.com/embed/2L91WMqw96A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+              iframe(width="560" height="315" src="https://www.youtube.com/embed/-YOtCoZbLEA" title="Construcción de un indicador de desempeño" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
             figcaption.fit___figcaption-video Video. Construcción de un indicador de desempeño
       .titles___box_tercer_nivel.mb-5(data-aos="fade-right")
         .col-lg-auto
@@ -467,8 +467,8 @@
       p.mb-5 A continuación, se presenta un recurso audiovisual que explica la importancia de los indicadores y su integración dentro de un sistema de gestión, destacando su utilidad para el seguimiento, la evaluación y la mejora continua de los procesos de seguridad:
       figure(data-aos="zoom-in").mb-5
         .video
-          iframe(width="560" height="315" src="https://www.youtube.com/embed/2L91WMqw96A" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
-        figcaption.fit___figcaption-video Video.  Indicadores
+          iframe(width="560" height="315" src="https://www.youtube.com/embed/olkrrqKWp5E" title="Indicadores" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen)
+        figcaption.fit___figcaption-video Video. Indicadores
       .titles___box_tercer_nivel.mb-5(data-aos="fade-right")
         .col-lg-auto
           figure
