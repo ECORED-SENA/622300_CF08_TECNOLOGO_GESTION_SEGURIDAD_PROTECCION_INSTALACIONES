@@ -356,22 +356,22 @@ export default {
     },
     {
       referencia:
-        'Philippou, A., Frey, S., & Rashid, A. (2019). Contextualizing and aligning security metrics with business objectives: A Goal-Question-Metric (GQM) approach.',
-      link: 'https://arxiv.org/abs/1910.05263 ',
+        'Philippou, E., Frey, S., & Rashid, A. (2019). Contextualising and aligning security metrics and business objectives: A GQM-based methodology. arXiv.',
+      link: 'https://doi.org/10.48550/arXiv.1910.05263',
     },
     {
       referencia:
-        'Satyanarayana, A. (2019). Integrating KRIs and KPIs for effective technology risk management. ISACA Journal. ',
+        'Tammineedi, R. L. S. (2019). Integrado KRIs and KPIs ara una gestión eficaz del riesgo tecnológico. ISACA Journal, 4. ',
       link: 'https://www.isaca.org/es-es/resources/isaca-journal/issues/2018/volume-4/integrating-kris-and-kpis-for-effective-technology-risk-management ',
     },
     {
       referencia:
         'UNDP. (2009). Handbook on planning, monitoring and evaluating for development results. ',
-      link: 'https://capacity4dev.europa.eu/library/handbook-planning-monitoring-and-evaluating-development-results-undp-2009_en ',
+      link: 'https://digitallibrary.un.org/record/671515?ln=es ',
     },
     {
       referencia:
-        'Boshell. (2022). Cómo construir un indicador para los programas de seguridad. ',
+        'Boshell Norman, C. A. (2022). Cómo construir un indicador para los programas de seguridad. ASOSEC.',
       link: 'https://asosec.co/como-construir-un-indicador-para-los-programas-de-seguridad/ ',
     },
   ],
@@ -382,13 +382,8 @@ export default {
         {
           nombre: 'Claudia Johanna Gómez Pérez',
           cargo:
-            'Profesional 06. Responsable del ecosistema virtual de recursos educativos digitales',
+            'Profesional 06. Responsable Ecosistema Virtual de Recursos Educativos Digitales ',
           centro: 'Centro Agroturístico - Regional Santander',
-        },
-        {
-          nombre: 'Olga Constanza Bermúdez Jaimes',
-          cargo: 'Responsable de línea de producción Huila',
-          centro: 'Dirección General',
         },
       ],
     },
@@ -396,20 +391,20 @@ export default {
       titulo: 'CONTENIDO INSTRUCCIONAL',
       autores: [
         {
-          nombre: 'María Angelica Gómez Morales',
+          nombre: 'María Angélica Gómez Morales',
           cargo: 'Experta temática',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Ana Roció Rosero Cortes',
+          nombre: 'Ana Rocío Rosero Cortes',
           cargo: 'Experta temática',
           centro:
             'Centro de Gestión Administrativa – Regional Distrito Capital',
         },
         {
           nombre: 'Leonardo Camacho Acevedo',
-          cargo: 'Experto temática',
+          cargo: 'Experto temático',
           centro:
             'Centro de Gestión Administrativa – Regional Distrito Capital',
         },
@@ -421,7 +416,7 @@ export default {
         },
         {
           nombre: 'Juan Pablo Cristancho Cubillos',
-          cargo: 'Experto temática',
+          cargo: 'Experto temático',
           centro:
             'Centro de Gestión Administrativa – Regional Distrito Capital',
         },
@@ -437,13 +432,13 @@ export default {
       titulo: 'DISEÑO Y DESARROLLO DE RECURSOS EDUCATIVOS DIGITALES',
       autores: [
         {
-          nombre: 'Carlos Julian Ramirez Benitez',
+          nombre: 'Carlos Julián Ramírez Benítez',
           cargo: 'Diseñador de contenidos digitales',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Robinson Javier Ordoñez Barreiro',
+          nombre: 'Robinson Javier Ordóñez Barreiro',
           cargo: 'Desarrollador <i>full stack</i>',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
@@ -462,18 +457,18 @@ export default {
         },
         {
           nombre: 'Juan Pablo Rojas Polania',
-          cargo: 'Animador y productor audiovisual',
+          cargo: 'Animador y productor multimedia',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
           nombre: 'Carlos Eduardo Garavito Parada',
-          cargo: 'Animador y productor audiovisual',
+          cargo: 'Animador y productor multimedia',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',
         },
         {
-          nombre: 'Maria Carolina Tamayo Lopez',
+          nombre: 'María Carolina Tamayo López',
           cargo: 'Locución',
           centro:
             'Centro Agroempresarial y Desarrollo Pecuario - Regional Huila',

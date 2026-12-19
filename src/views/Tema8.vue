@@ -224,7 +224,7 @@
                   li.mb-0
                     span.fa-li
                       i.fas.fa-check-circle
-                    | #[b Revisar la infraestructura eléctrica:] garantizar un suministro estable mediante redes y sistemas ups adecuados.
+                    | #[b Revisar la infraestructura eléctrica:] garantizar un suministro estable mediante redes y sistemas UPS adecuados.
                   li.mb-0
                     span.fa-li
                       i.fas.fa-check-circle
@@ -255,7 +255,7 @@
               img(src='@/assets/curso/temas/t8/img13.svg', alt='' style="max-width: 85px").m-auto
           .col-xl.mb-4.mb-lg-0
             h4 Ejemplo 7
-            p.mb-0 Se invita a leer el documento Ejemplo 7, donde se aborda el índice de satisfacción del cliente (Net Promoter Score - NPS) como un KPI estratégico aplicado a los servicios de seguridad privada.
+            p.mb-0 Se invita a leer el documento Ejemplo 7, donde se aborda el índice de satisfacción del cliente (#[i Net Promoter Score] - NPS) como un KPI estratégico aplicado a los servicios de seguridad privada.
           .col-xl-2
             a.boton.color-acento-botones.texto-negro(:href="obtenerLink('/downloads/Anexos/Anexo_ejemplo_7.pdf')" target="_blank" type="application/pdf")
               span Descargar

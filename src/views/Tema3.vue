@@ -162,7 +162,7 @@
       .row.justify-content-center.mb-5
         .col-xl-8
           .titulo-sexto.color-acento-contenido.mb-2(data-aos="fade-right")
-            h5 Tabla 4.
+            h5 Tabla 4. Variables para el análisis de las incidencias de acceso no autorizado
             span 
           .tabla-a(data-aos="zoom-in")
             table
