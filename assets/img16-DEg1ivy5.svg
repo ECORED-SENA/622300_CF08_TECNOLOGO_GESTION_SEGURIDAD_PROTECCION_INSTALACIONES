@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="118" height="118" viewBox="0 0 118 118">
+  <defs>
+    <filter id="Rectangle_411831" x="0" y="0" width="118" height="118" filterUnits="userSpaceOnUse">
+      <feOffset dy="3" input="SourceAlpha"/>
+      <feGaussianBlur stdDeviation="3" result="blur"/>
+      <feFlood flood-opacity="0.161"/>
+      <feComposite operator="in" in2="blur"/>
+      <feComposite in="SourceGraphic"/>
+    </filter>
+  </defs>
+  <g id="Group_1264165" data-name="Group 1264165" transform="translate(-585.68 -3829.812)">
+    <g id="Group_1249948" data-name="Group 1249948" transform="translate(258.898 -22.188)">
+      <g transform="matrix(1, 0, 0, 1, 326.78, 3852)" filter="url(#Rectangle_411831)">
+        <g id="Rectangle_411831-2" data-name="Rectangle 411831" transform="translate(9 6)" fill="#a4e0d4" stroke="#fff" stroke-width="2">
+          <path d="M5,0H68a32,32,0,0,1,32,32V95a5,5,0,0,1-5,5H32A32,32,0,0,1,0,68V5A5,5,0,0,1,5,0Z" stroke="none"/>
+          <path d="M5,1H68A31,31,0,0,1,99,32V95a4,4,0,0,1-4,4H32A31,31,0,0,1,1,68V5A4,4,0,0,1,5,1Z" fill="none"/>
+        </g>
+      </g>
+    </g>
+    <g id="genealogista" transform="translate(609 3854.86)">
+      <rect id="Rectangle_437662" data-name="Rectangle 437662" width="12.36" height="22.66" transform="translate(0.966 21.566)" fill="#ffcd78"/>
+      <path id="Path_1300690" data-name="Path 1300690" d="M9.575,188.428v-20.6H7.515v22.66h12.36v-2.06Z" transform="translate(-6.549 -146.262)" fill="#f7a840"/>
+      <rect id="Rectangle_437663" data-name="Rectangle 437663" width="12.36" height="12.36" transform="translate(27.746 9.206)" fill="#c2de5d"/>
+      <path id="Path_1300691" data-name="Path 1300691" d="M217.982,81.94V71.64h-2.06V84h12.36V81.94Z" transform="translate(-188.176 -62.434)" fill="#9acc5c"/>
+      <rect id="Rectangle_437664" data-name="Rectangle 437664" width="12.36" height="12.36" transform="translate(27.746 44.226)" fill="#c2de5d"/>
+      <path id="Path_1300692" data-name="Path 1300692" d="M217.982,354.472v-10.3h-2.06v12.36h12.36v-2.06Z" transform="translate(-188.176 -299.945)" fill="#9acc5c"/>
+      <rect id="Rectangle_437665" data-name="Rectangle 437665" width="12.36" height="12.36" transform="translate(52.467 0.966)" fill="#41cde0"/>
+      <path id="Path_1300693" data-name="Path 1300693" d="M410.357,17.815V7.515H408.3v12.36h12.36v-2.06Z" transform="translate(-355.83 -6.549)" fill="#1ea9bd"/>
+      <rect id="Rectangle_437666" data-name="Rectangle 437666" width="12.36" height="12.36" transform="translate(52.467 17.446)" fill="#41cde0"/>
+      <path id="Path_1300694" data-name="Path 1300694" d="M410.357,146.065v-10.3H408.3v12.36h12.36v-2.06Z" transform="translate(-355.83 -118.319)" fill="#1ea9bd"/>
+      <rect id="Rectangle_437667" data-name="Rectangle 437667" width="12.36" height="12.36" transform="translate(52.467 52.467)" fill="#41cde0"/>
+      <path id="Path_1300695" data-name="Path 1300695" d="M410.357,418.6V408.3H408.3v12.36h12.36V418.6Z" transform="translate(-355.83 -355.83)" fill="#1ea9bd"/>
+      <rect id="Rectangle_437668" data-name="Rectangle 437668" width="12.36" height="12.36" transform="translate(52.467 35.986)" fill="#41cde0"/>
+      <path id="Path_1300696" data-name="Path 1300696" d="M410.357,290.347v-10.3H408.3v12.36h12.36v-2.06Z" transform="translate(-355.83 -244.061)" fill="#1ea9bd"/>
+      <path id="Path_1300697" data-name="Path 1300697" d="M52.467,14.292h12.36a.966.966,0,0,0,.966-.966V.966A.966.966,0,0,0,64.827,0H52.467A.966.966,0,0,0,51.5.966V6.549L45.855,9.372a.966.966,0,0,0-.534.864V14.42H41.072V9.206a.966.966,0,0,0-.966-.966H27.746a.966.966,0,0,0-.966.966v6.727l-7.854,5.89a.965.965,0,0,0-.386.773v9.335H14.291V21.566a.966.966,0,0,0-.966-.966H.966A.966.966,0,0,0,0,21.566v4.206a.966.966,0,0,0,1.931,0v-3.24H12.36V43.261H1.931V30.318a.966.966,0,1,0-1.931,0V44.226a.966.966,0,0,0,.966.966h12.36a.966.966,0,0,0,.966-.966V33.862h4.249V43.2a.965.965,0,0,0,.386.773l7.854,5.89v6.727a.966.966,0,0,0,.966.966h12.36a.966.966,0,0,0,.966-.966V51.372h4.249v4.185a.965.965,0,0,0,.534.864L51.5,59.244v5.583a.966.966,0,0,0,.966.966h12.36a.966.966,0,0,0,.966-.966V52.467a.966.966,0,0,0-.966-.966H52.467a.966.966,0,0,0-.966.966v4.618L47.252,54.96V45.853L51.5,43.729v4.618a.966.966,0,0,0,.966.966h12.36a.966.966,0,0,0,.966-.966V35.986a.966.966,0,0,0-.966-.966H52.467a.966.966,0,0,0-.966.966V41.57l-5.646,2.823a.966.966,0,0,0-.534.864v4.185H41.072V44.227a.966.966,0,0,0-.966-.966H27.746a.966.966,0,0,0-.966.966v3.219l-6.309-4.732V23.079l6.309-4.732v3.219a.966.966,0,0,0,.966.966h12.36a.966.966,0,0,0,.966-.966V16.352h4.249v4.185a.965.965,0,0,0,.534.864L51.5,24.223v5.583a.966.966,0,0,0,.966.966h12.36a.966.966,0,0,0,.966-.966V17.446a.966.966,0,0,0-.966-.966H52.467a.966.966,0,0,0-.966.966v4.618l-4.249-2.124V10.833L51.5,8.708v4.618A.965.965,0,0,0,52.467,14.292Zm.966,39.141H63.861V63.861H53.432Zm0-16.48H63.861V47.381H53.432Zm-24.721,8.24H39.141V55.621H28.712ZM39.141,20.6H28.712V10.172H39.141Zm14.292-2.189H63.861V28.841H53.432Zm0-16.48H63.861V12.36H53.432Z"/>
+    </g>
+  </g>
+</svg>
